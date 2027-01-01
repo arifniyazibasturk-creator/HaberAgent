@@ -1,69 +1,36 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "events": [
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "Sigara ve akaryakıtta ÖTV düzenlemesi! Yeni oranlar Resmi Gazete'de - Son Dakika",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkJOOXFkaXFseFVEdkFzVzVJR2hPV0hOMXVMdEl2WC1LOVpXRW9tNFE0ZWZvSEZrSXgxSnkzazJvTFNaMERLMGF4VG5rRDJEVHhoZXBXWEFaVjBXeFI4b0dUaHU3TjVvdU9GdnloQXl6eUFNdjFJNGNjRkhyeUplc2RjR0VrelZWa1RCWFJJc2hONllI0gGSAUFVX3lxTFBEbmZXbXk0STQyM0MzM2Z6LUNQTk9rcWlwV2JMT1kxNjVRdlotVXRYVHpEdEg0a1ZGbmJJTGxmRjFvWVF1S1BHZk1nSHRGeTRmS2NiLUI2cjJINmtMVEtiUW1nNWFsa3pleFhKa2t1OVVYNkFTM2NFTEJNc1ZCQVJUX3F4aDZuZGtLMlF3ZlJrYWRR?oc=5\" target=\"_blank\">Sigara ve akaryakıtta ÖTV düzenlemesi! Yeni oranlar Resmi Gazete'de</a>  <font color=\"#6f6f6f\">Son Dakika</font>",
+      "title": "Resmi Gazete'de yayımlandı... İnönü Üniversitesi 2 akademik personel alacak - Malatya Sonsöz Haber",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFZ4VkNvMEtYYkUxSzZCcUplc0p0SUhBZU1wSU5TWldzREI2RC0zY1dNS2ZIbWVlb2dmeG9xQ1dXSl9CX2tTcHJub0t5TktJYjBXZkZKUXRmYmFVZlNwV2hwd1N3cDZTUnZYa0l0QkF1ZEhFSU81bFNuQklvYkEtOGl2WjJwR0o0b092cDI4NWxFb1RyeTM4Tmd0NkhTcnUtQkU4dHNUYjNuNlZoTEgwUFAza1hMQdIBuwFBVV95cUxPRWgyS0xiUlZWTy1ielk2UXVDbVNZaFN6b1RpUVctWW1ObnhpdEdLdXRYOEtIOXVBUFNpUDJSUTJBNTYzVWlTM1JKT2ZBWHF0Zzh2NnY1TDY2amNCMUdGa1RjTF8yZ1FQMTFrdlBFaHFDNHFGSnFQbTlJellNNFdpU0JuWWx4ZmJMaWlHTzl0MnkzbUlFakZ3aUt6bGFCUHJJX2NOQS1OeUxFX1QwRncwelF3ZDlHZXUtOTFz?oc=5\" target=\"_blank\">Resmi Gazete'de yayımlandı... İnönü Üniversitesi 2 akademik personel alacak</a>  <font color=\"#6f6f6f\">Malatya Sonsöz Haber</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-31T03:35:30.000Z",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkJOOXFkaXFseFVEdkFzVzVJR2hPV0hOMXVMdEl2WC1LOVpXRW9tNFE0ZWZvSEZrSXgxSnkzazJvTFNaMERLMGF4VG5rRDJEVHhoZXBXWEFaVjBXeFI4b0dUaHU3TjVvdU9GdnloQXl6eUFNdjFJNGNjRkhyeUplc2RjR0VrelZWa1RCWFJJc2hONllI0gGSAUFVX3lxTFBEbmZXbXk0STQyM0MzM2Z6LUNQTk9rcWlwV2JMT1kxNjVRdlotVXRYVHpEdEg0a1ZGbmJJTGxmRjFvWVF1S1BHZk1nSHRGeTRmS2NiLUI2cjJINmtMVEtiUW1nNWFsa3pleFhKa2t1OVVYNkFTM2NFTEJNc1ZCQVJUX3F4aDZuZGtLMlF3ZlJrYWRR?oc=5",
+      "timestamp": "2026-12-31T20:10:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFZ4VkNvMEtYYkUxSzZCcUplc0p0SUhBZU1wSU5TWldzREI2RC0zY1dNS2ZIbWVlb2dmeG9xQ1dXSl9CX2tTcHJub0t5TktJYjBXZkZKUXRmYmFVZlNwV2hwd1N3cDZTUnZYa0l0QkF1ZEhFSU81bFNuQklvYkEtOGl2WjJwR0o0b092cDI4NWxFb1RyeTM4Tmd0NkhTcnUtQkU4dHNUYjNuNlZoTEgwUFAza1hMQdIBuwFBVV95cUxPRWgyS0xiUlZWTy1ielk2UXVDbVNZaFN6b1RpUVctWW1ObnhpdEdLdXRYOEtIOXVBUFNpUDJSUTJBNTYzVWlTM1JKT2ZBWHF0Zzh2NnY1TDY2amNCMUdGa1RjTF8yZ1FQMTFrdlBFaHFDNHFGSnFQbTlJellNNFdpU0JuWWx4ZmJMaWlHTzl0MnkzbUlFakZ3aUt6bGFCUHJJX2NOQS1OeUxFX1QwRncwelF3ZDlHZXUtOTFz?oc=5",
       "isRelevant": false,
       "analysis": null
     },
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "Ev alıp satacakları ilgilendiriyor! Değer Bilgi Merkezi ile fiyatlar şeffaflaşacak - A Haber",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHQxS0M1MGRuNTRpRE95eWhZcUo3RkprQ0p5QTVaNnIzYzlEWktTY1NDMWhwRkFCRDRiaDdOQWRzOFJkYWY2a1E0UkpnMjNkOWF2empwcHlGc0Yya25vNUpFX01RNlM0UXd5Y2V6T3RhQTBlbXJUWFk4SndxaVlPNXFna1pCdl93MF9HNXNJMlBZZ3FtRmE1ZHo4bWtTTFVaVWdKSzFUV2RCNm8wR3lQUVFB?oc=5\" target=\"_blank\">Ev alıp satacakları ilgilendiriyor! Değer Bilgi Merkezi ile fiyatlar şeffaflaşacak</a>  <font color=\"#6f6f6f\">A Haber</font>",
+      "title": "2027 Bütçe Kanunu ve 2025 Kesin Hesap Kanunu Resmi Gazete'de yayımlandı - Gerçek Haberci",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFlkWTJaRlBiRzVwaDNUc3Z3QWxNMWU0LU93MDNpYlp1TlF3TlBqSzJ3Q0JLOFAyenBieE5XVDluaDhZVDQ4c2NaNHZraVBkUHY3M196VmlzN0ZrS2JJM1RidTI5QnFhSGxhSC1hRnVlaW54QzJFWHZzUU50TTZZNHl4M0d5MmUzaUxINlpsdk1nWHpnZkVuNXE1ZklIdlh1ZlpVOXNjVnNXb0J3UWx5U1pPUHbSAboBQVVfeXFMTnpnckNhV2VIdXA2cFh5LXRyZ2FwdC1wbDlGNTN0NVcwWjBieGVMTHVNRGZ3T1J0em5TTDhGVWxHWnhzZFd4NDJQWU9hSE9UYjNJa0NVY2tGazA3V3A2aklFd0xaTmIxN1ozdjJJWFZFaF9xYlRTTGNEWTVCVWtNU2w0TlNPZEZkbDhwWEllYU5hYTJWYTEtaGlROERrSnJGUjhwSDNCdWNjQlhIVEJ0aUNzdlRzS0dyM0RB?oc=5\" target=\"_blank\">2027 Bütçe Kanunu ve 2025 Kesin Hesap Kanunu Resmi Gazete'de yayımlandı</a>  <font color=\"#6f6f6f\">Gerçek Haberci</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-30T11:18:57.000Z",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHQxS0M1MGRuNTRpRE95eWhZcUo3RkprQ0p5QTVaNnIzYzlEWktTY1NDMWhwRkFCRDRiaDdOQWRzOFJkYWY2a1E0UkpnMjNkOWF2empwcHlGc0Yya25vNUpFX01RNlM0UXd5Y2V6T3RhQTBlbXJUWFk4SndxaVlPNXFna1pCdl93MF9HNXNJMlBZZ3FtRmE1ZHo4bWtTTFVaVWdKSzFUV2RCNm8wR3lQUVFB?oc=5",
+      "timestamp": "2026-12-31T18:23:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFlkWTJaRlBiRzVwaDNUc3Z3QWxNMWU0LU93MDNpYlp1TlF3TlBqSzJ3Q0JLOFAyenBieE5XVDluaDhZVDQ4c2NaNHZraVBkUHY3M196VmlzN0ZrS2JJM1RidTI5QnFhSGxhSC1hRnVlaW54QzJFWHZzUU50TTZZNHl4M0d5MmUzaUxINlpsdk1nWHpnZkVuNXE1ZklIdlh1ZlpVOXNjVnNXb0J3UWx5U1pPUHbSAboBQVVfeXFMTnpnckNhV2VIdXA2cFh5LXRyZ2FwdC1wbDlGNTN0NVcwWjBieGVMTHVNRGZ3T1J0em5TTDhGVWxHWnhzZFd4NDJQWU9hSE9UYjNJa0NVY2tGazA3V3A2aklFd0xaTmIxN1ozdjJJWFZFaF9xYlRTTGNEWTVCVWtNU2w0TlNPZEZkbDhwWEllYU5hYTJWYTEtaGlROERrSnJGUjhwSDNCdWNjQlhIVEJ0aUNzdlRzS0dyM0RB?oc=5",
       "isRelevant": false,
       "analysis": null
     },
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "12 YIL GEÇTİ - Roboski ailelerinden dava avukatlarına AYM başvurusu hakkında 5 soru - Rudaw",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPelJlMmozRU1TTG5PYzhxT3dwQjdDdkFTaEIwOTlLWDJTdlpKeTR3WWNSZENsVnhGR2FrVmFoTmFOa1lBZUFxSjdIdHl1YWFxTmVUNW45UjlONjBwTEFKam5hQ1BrYjhCbUF0ZTJRTW9JWEd5UDhSQkMxaGJ2UHExaUF1X1ZTaG9nby10SFlMYTFnZUxOT2llbnZSZEprZTU2Q2RUaGVTZ3p2Q3Nua0VhaG41UkQzZ2wyYkhOY01OVTFwM3FMODViSHRKTk9WYUN5R1FZWDdYSGFULVZkSUtVTF9uTmc5Tzh3TnZZd3BFUl81UFYwa3c?oc=5\" target=\"_blank\">12 YIL GEÇTİ - Roboski ailelerinden dava avukatlarına AYM başvurusu hakkında 5 soru</a>  <font color=\"#6f6f6f\">Rudaw</font>",
+      "title": "Şükran Doğan: 12 yıl sonra AYM'ye atanan ilk kadın üye kim? - BBC",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE95TXFCMGVldnZhQmFJa2NDRjVLZlJNVGhLem1BVVZmVkxQZ2FSQnM4Q2ZRV2NiRGVTWGxHa2pnTTB0b3BPQ3dfMXRGSThDUUpUZHFtVllIMExqSTZkYnfSAWNBVV95cUxQS2NjYnZFTkxjSFp6SkNmVE9nemswSHdUY21RVUtBbXY5NmZFWXlkRUstTEFRYm5VNlI5WE1WNXB6MzVrYjRMcXlIeW1SXzlJSkFaY2xiMjkzTlRJNnhxRHh4WTA?oc=5\" target=\"_blank\">Şükran Doğan: 12 yıl sonra AYM'ye atanan ilk kadın üye kim?</a>  <font color=\"#6f6f6f\">BBC</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-30T11:24:47.000Z",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPelJlMmozRU1TTG5PYzhxT3dwQjdDdkFTaEIwOTlLWDJTdlpKeTR3WWNSZENsVnhGR2FrVmFoTmFOa1lBZUFxSjdIdHl1YWFxTmVUNW45UjlONjBwTEFKam5hQ1BrYjhCbUF0ZTJRTW9JWEd5UDhSQkMxaGJ2UHExaUF1X1ZTaG9nby10SFlMYTFnZUxOT2llbnZSZEprZTU2Q2RUaGVTZ3p2Q3Nua0VhaG41UkQzZ2wyYkhOY01OVTFwM3FMODViSHRKTk9WYUN5R1FZWDdYSGFULVZkSUtVTF9uTmc5Tzh3TnZZd3BFUl81UFYwa3c?oc=5",
-      "isRelevant": false,
-      "analysis": null
-    },
-    {
-      "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "İşyerlerinde acil durum yönetmeliği değişti: O cihaz zorunlu oldu - Çanakkale Kalem Gazetesi",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNWTRVbTI5ZnBTcnVRTXhJTnNhWGJNWTlMcW1SVDQtU1ZpdHF2dGNlNlhmcFdwTkU5MG9xTzF5TFYwNjc3M3IyU3RubDZJY0tNQ0lIaWFkU09VRVR2N0E1QlVkdVpWS0hzZVI5eFNXVGF1SGNwb1UxbGlIY1o4eDFJN1E1Vm90dzBNbmM3VkVIVVhhQjRadGcyZnh4T0pDSWx6S1VzVUlsdkdwYl9tb2JV?oc=5\" target=\"_blank\">İşyerlerinde acil durum yönetmeliği değişti: O cihaz zorunlu oldu</a>  <font color=\"#6f6f6f\">Çanakkale Kalem Gazetesi</font>",
-      "category": "Resmî Gazete",
-      "subType": "Genel",
-      "timestamp": "2026-12-30T23:10:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWTRVbTI5ZnBTcnVRTXhJTnNhWGJNWTlMcW1SVDQtU1ZpdHF2dGNlNlhmcFdwTkU5MG9xTzF5TFYwNjc3M3IyU3RubDZJY0tNQ0lIaWFkU09VRVR2N0E1QlVkdVpWS0hzZVI5eFNXVGF1SGNwb1UxbGlIY1o4eDFJN1E1Vm90dzBNbmM3VkVIVVhhQjRadGcyZnh4T0pDSWx6S1VzVUlsdkdwYl9tb2JV?oc=5",
-      "isRelevant": false,
-      "analysis": null
-    },
-    {
-      "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "1 Ocak 2027’de toplu taşıma ücretsiz mi? Başkan Erdoğan imzaladı! Ücret alınmayacak 5 hat - Takvim",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0RTQXdTTUNiQVBWdmZ2aHVWS1NFaHMyQkl1QWJZd0d0blBnNTJsSXNxNlhxaXctUFRXLWN3azJFdm9sRmdlUnZNeFRDeVVlWkRiZzFwVDhOV2EtMkdIV2Z5Y3NQTkgtRUFLdmF3NVlqcjhSR2NybjdrSlVFc2F0UjBGZzZ2LVNM?oc=5\" target=\"_blank\">1 Ocak 2027’de toplu taşıma ücretsiz mi? Başkan Erdoğan imzaladı! Ücret alınmayacak 5 hat</a>  <font color=\"#6f6f6f\">Takvim</font>",
-      "category": "Resmî Gazete",
-      "subType": "Genel",
-      "timestamp": "2026-12-30T10:43:16.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0RTQXdTTUNiQVBWdmZ2aHVWS1NFaHMyQkl1QWJZd0d0blBnNTJsSXNxNlhxaXctUFRXLWN3azJFdm9sRmdlUnZNeFRDeVVlWkRiZzFwVDhOV2EtMkdIV2Z5Y3NQTkgtRUFLdmF3NVlqcjhSR2NybjdrSlVFc2F0UjBGZzZ2LVNM?oc=5",
-      "isRelevant": false,
-      "analysis": null
-    },
-    {
-      "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "Bakan Kurum: Konut, iş yeri ve arsaların satışında yeni bir dönemi başlatıyoruz - DHA | Demirören Haber Ajansı",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPcERjcmZfOVJvd2tkR01vdlVGXzRNakVWamFOZFV0N29sSUNTSjNieVZwU1RBQlZrazVHdXhMRV9XeDRERTVoMmRMUGU3QlV3Z01YQnZzOHNSdGxpdE12UG91Z3l2YW5yckhZbkdfc1E4cnZZbFBiaXpoVmR0bmluX3pPbGN0LVlheFlFazRZaE00SmJiUE1LcWl0NzlYS3k5T01Pd1UzN09MUGFJWi03WHJZM1pxZw?oc=5\" target=\"_blank\">Bakan Kurum: Konut, iş yeri ve arsaların satışında yeni bir dönemi başlatıyoruz</a>  <font color=\"#6f6f6f\">DHA | Demirören Haber Ajansı</font>",
-      "category": "Resmî Gazete",
-      "subType": "Genel",
-      "timestamp": "2026-12-30T10:09:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcERjcmZfOVJvd2tkR01vdlVGXzRNakVWamFOZFV0N29sSUNTSjNieVZwU1RBQlZrazVHdXhMRV9XeDRERTVoMmRMUGU3QlV3Z01YQnZzOHNSdGxpdE12UG91Z3l2YW5yckhZbkdfc1E4cnZZbFBiaXpoVmR0bmluX3pPbGN0LVlheFlFazRZaE00SmJiUE1LcWl0NzlYS3k5T01Pd1UzN09MUGFJWi03WHJZM1pxZw?oc=5",
+      "timestamp": "2026-12-31T11:24:07.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95TXFCMGVldnZhQmFJa2NDRjVLZlJNVGhLem1BVVZmVkxQZ2FSQnM4Q2ZRV2NiRGVTWGxHa2pnTTB0b3BPQ3dfMXRGSThDUUpUZHFtVllIMExqSTZkYnfSAWNBVV95cUxQS2NjYnZFTkxjSFp6SkNmVE9nemswSHdUY21RVUtBbXY5NmZFWXlkRUstTEFRYm5VNlI5WE1WNXB6MzVrYjRMcXlIeW1SXzlJSkFaY2xiMjkzTlRJNnhxRHh4WTA?oc=5",
       "isRelevant": false,
       "analysis": null
     }
