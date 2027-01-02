@@ -1,36 +1,69 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "events": [
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "Resmi Gazete'de yayımlandı... İnönü Üniversitesi 2 akademik personel alacak - Malatya Sonsöz Haber",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFZ4VkNvMEtYYkUxSzZCcUplc0p0SUhBZU1wSU5TWldzREI2RC0zY1dNS2ZIbWVlb2dmeG9xQ1dXSl9CX2tTcHJub0t5TktJYjBXZkZKUXRmYmFVZlNwV2hwd1N3cDZTUnZYa0l0QkF1ZEhFSU81bFNuQklvYkEtOGl2WjJwR0o0b092cDI4NWxFb1RyeTM4Tmd0NkhTcnUtQkU4dHNUYjNuNlZoTEgwUFAza1hMQdIBuwFBVV95cUxPRWgyS0xiUlZWTy1ielk2UXVDbVNZaFN6b1RpUVctWW1ObnhpdEdLdXRYOEtIOXVBUFNpUDJSUTJBNTYzVWlTM1JKT2ZBWHF0Zzh2NnY1TDY2amNCMUdGa1RjTF8yZ1FQMTFrdlBFaHFDNHFGSnFQbTlJellNNFdpU0JuWWx4ZmJMaWlHTzl0MnkzbUlFakZ3aUt6bGFCUHJJX2NOQS1OeUxFX1QwRncwelF3ZDlHZXUtOTFz?oc=5\" target=\"_blank\">Resmi Gazete'de yayımlandı... İnönü Üniversitesi 2 akademik personel alacak</a>  <font color=\"#6f6f6f\">Malatya Sonsöz Haber</font>",
+      "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de - Haber 7",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnY3ZzNHY2UxN3YzOC1pTC1xMFY3M0xEZmo4S2U4bmpabmRZTmpkenFOa1dXRW9OU0d4a0tQNnBMRnFNaFl2ZVBiQ2lvU2Y0QzRndDRwUXFYV2FqRUlRdVFWNVpYTkxBV0l1cWhXbEhyN2xGTmdPekFaY2JkMi1mdl9pYm9GcjVzeTZONFExYklqdjY0SGVtX3lKUTFGcW1sX21wRnRJUDNFN3M1Z3dOZlYxUdIBpwFBVV95cUxOV1QzaURYaXJ5YkthbWxoUTU0VERwWDR2RXhnVUdrOHMtV2l1MGc4S0hEQUVSV3VCdnNQeFZKQnVaV3I1NG1CZG5BQ0dmY2lxRTBycTEyOWhBdDJadUxkbWROWFdDOE5wUWZvWHpvNVZDaFZNTXZiTlF6emFrOHN3YVlhNGsxaDVZci1aOHVXQXpYZ0JMZ2ZUamtUOVNncDFrSEhhT0ZNOA?oc=5\" target=\"_blank\">2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de</a>  <font color=\"#6f6f6f\">Haber 7</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-31T20:10:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFZ4VkNvMEtYYkUxSzZCcUplc0p0SUhBZU1wSU5TWldzREI2RC0zY1dNS2ZIbWVlb2dmeG9xQ1dXSl9CX2tTcHJub0t5TktJYjBXZkZKUXRmYmFVZlNwV2hwd1N3cDZTUnZYa0l0QkF1ZEhFSU81bFNuQklvYkEtOGl2WjJwR0o0b092cDI4NWxFb1RyeTM4Tmd0NkhTcnUtQkU4dHNUYjNuNlZoTEgwUFAza1hMQdIBuwFBVV95cUxPRWgyS0xiUlZWTy1ielk2UXVDbVNZaFN6b1RpUVctWW1ObnhpdEdLdXRYOEtIOXVBUFNpUDJSUTJBNTYzVWlTM1JKT2ZBWHF0Zzh2NnY1TDY2amNCMUdGa1RjTF8yZ1FQMTFrdlBFaHFDNHFGSnFQbTlJellNNFdpU0JuWWx4ZmJMaWlHTzl0MnkzbUlFakZ3aUt6bGFCUHJJX2NOQS1OeUxFX1QwRncwelF3ZDlHZXUtOTFz?oc=5",
+      "timestamp": "2027-01-01T18:22:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnY3ZzNHY2UxN3YzOC1pTC1xMFY3M0xEZmo4S2U4bmpabmRZTmpkenFOa1dXRW9OU0d4a0tQNnBMRnFNaFl2ZVBiQ2lvU2Y0QzRndDRwUXFYV2FqRUlRdVFWNVpYTkxBV0l1cWhXbEhyN2xGTmdPekFaY2JkMi1mdl9pYm9GcjVzeTZONFExYklqdjY0SGVtX3lKUTFGcW1sX21wRnRJUDNFN3M1Z3dOZlYxUdIBpwFBVV95cUxOV1QzaURYaXJ5YkthbWxoUTU0VERwWDR2RXhnVUdrOHMtV2l1MGc4S0hEQUVSV3VCdnNQeFZKQnVaV3I1NG1CZG5BQ0dmY2lxRTBycTEyOWhBdDJadUxkbWROWFdDOE5wUWZvWHpvNVZDaFZNTXZiTlF6emFrOHN3YVlhNGsxaDVZci1aOHVXQXpYZ0JMZ2ZUamtUOVNncDFrSEhhT0ZNOA?oc=5",
       "isRelevant": false,
       "analysis": null
     },
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "2027 Bütçe Kanunu ve 2025 Kesin Hesap Kanunu Resmi Gazete'de yayımlandı - Gerçek Haberci",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFlkWTJaRlBiRzVwaDNUc3Z3QWxNMWU0LU93MDNpYlp1TlF3TlBqSzJ3Q0JLOFAyenBieE5XVDluaDhZVDQ4c2NaNHZraVBkUHY3M196VmlzN0ZrS2JJM1RidTI5QnFhSGxhSC1hRnVlaW54QzJFWHZzUU50TTZZNHl4M0d5MmUzaUxINlpsdk1nWHpnZkVuNXE1ZklIdlh1ZlpVOXNjVnNXb0J3UWx5U1pPUHbSAboBQVVfeXFMTnpnckNhV2VIdXA2cFh5LXRyZ2FwdC1wbDlGNTN0NVcwWjBieGVMTHVNRGZ3T1J0em5TTDhGVWxHWnhzZFd4NDJQWU9hSE9UYjNJa0NVY2tGazA3V3A2aklFd0xaTmIxN1ozdjJJWFZFaF9xYlRTTGNEWTVCVWtNU2w0TlNPZEZkbDhwWEllYU5hYTJWYTEtaGlROERrSnJGUjhwSDNCdWNjQlhIVEJ0aUNzdlRzS0dyM0RB?oc=5\" target=\"_blank\">2027 Bütçe Kanunu ve 2025 Kesin Hesap Kanunu Resmi Gazete'de yayımlandı</a>  <font color=\"#6f6f6f\">Gerçek Haberci</font>",
+      "title": "1 Ocak 2027’de toplu taşıma ücretsiz mi? Başkan Erdoğan imzaladı! Ücret alınmayacak 5 hat - Takvim",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0RTQXdTTUNiQVBWdmZ2aHVWS1NFaHMyQkl1QWJZd0d0blBnNTJsSXNxNlhxaXctUFRXLWN3azJFdm9sRmdlUnZNeFRDeVVlWkRiZzFwVDhOV2EtMkdIV2Z5Y3NQTkgtRUFLdmF3NVlqcjhSR2NybjdrSlVFc2F0UjBGZzZ2LVNM?oc=5\" target=\"_blank\">1 Ocak 2027’de toplu taşıma ücretsiz mi? Başkan Erdoğan imzaladı! Ücret alınmayacak 5 hat</a>  <font color=\"#6f6f6f\">Takvim</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-31T18:23:00.000Z",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUFlkWTJaRlBiRzVwaDNUc3Z3QWxNMWU0LU93MDNpYlp1TlF3TlBqSzJ3Q0JLOFAyenBieE5XVDluaDhZVDQ4c2NaNHZraVBkUHY3M196VmlzN0ZrS2JJM1RidTI5QnFhSGxhSC1hRnVlaW54QzJFWHZzUU50TTZZNHl4M0d5MmUzaUxINlpsdk1nWHpnZkVuNXE1ZklIdlh1ZlpVOXNjVnNXb0J3UWx5U1pPUHbSAboBQVVfeXFMTnpnckNhV2VIdXA2cFh5LXRyZ2FwdC1wbDlGNTN0NVcwWjBieGVMTHVNRGZ3T1J0em5TTDhGVWxHWnhzZFd4NDJQWU9hSE9UYjNJa0NVY2tGazA3V3A2aklFd0xaTmIxN1ozdjJJWFZFaF9xYlRTTGNEWTVCVWtNU2w0TlNPZEZkbDhwWEllYU5hYTJWYTEtaGlROERrSnJGUjhwSDNCdWNjQlhIVEJ0aUNzdlRzS0dyM0RB?oc=5",
+      "timestamp": "2027-01-01T21:26:29.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0RTQXdTTUNiQVBWdmZ2aHVWS1NFaHMyQkl1QWJZd0d0blBnNTJsSXNxNlhxaXctUFRXLWN3azJFdm9sRmdlUnZNeFRDeVVlWkRiZzFwVDhOV2EtMkdIV2Z5Y3NQTkgtRUFLdmF3NVlqcjhSR2NybjdrSlVFc2F0UjBGZzZ2LVNM?oc=5",
       "isRelevant": false,
       "analysis": null
     },
     {
       "source": "Türkiye Cumhuriyeti Resmî Gazete",
-      "title": "Şükran Doğan: 12 yıl sonra AYM'ye atanan ilk kadın üye kim? - BBC",
-      "body": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE95TXFCMGVldnZhQmFJa2NDRjVLZlJNVGhLem1BVVZmVkxQZ2FSQnM4Q2ZRV2NiRGVTWGxHa2pnTTB0b3BPQ3dfMXRGSThDUUpUZHFtVllIMExqSTZkYnfSAWNBVV95cUxQS2NjYnZFTkxjSFp6SkNmVE9nemswSHdUY21RVUtBbXY5NmZFWXlkRUstTEFRYm5VNlI5WE1WNXB6MzVrYjRMcXlIeW1SXzlJSkFaY2xiMjkzTlRJNnhxRHh4WTA?oc=5\" target=\"_blank\">Şükran Doğan: 12 yıl sonra AYM'ye atanan ilk kadın üye kim?</a>  <font color=\"#6f6f6f\">BBC</font>",
+      "title": "Resmi Gazete'de yayımlandı: Haluk Bayraktar sebebini açıklayarak 30 avroluk sınıra itiraz etti - Yeni Akit Gazetesi",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVQwTkJSNFpZSm5QcjQxak96Uy1USEhIcURXeFBYaXdUNzVpUVpnMkFEMFc4LVlnMUluQUVCVWJuTENDcldVakpzNWh5QW10cE1rRWViZTF1YkNpaXFYOGQzalBfbERlX1BheXpzWTJrN0xtS2FJQWh6V2lKa005eGxwbFlqSG9VSTE3MXJDTmZlXzBWbkNaLWFtQzA2Qm5odjJoam9NT3VCUURjTWtxdVp5VW1XaDRoelHSAbwBQVVfeXFMT0N1QUxIaWtlQVJXOEpaUThaN3JlU25qOGxiUXVxZEFzM2swZTEtWG9ZTTdsT0hvejlHdHUxZ2ZOVEVBTFhNODNIS3dveVZ4b0lWWTd5NGNtcUdoRnZvakZqeGJheFRLeEJsVmFVX2I3Zkdqb0lfUV9kX2oyaloyWXhRRG0wakN1cjJRaWR5UGRVNUtLN09wQ3pFOS0yOVQ1OEdaWmQyZmJhSjBoUHJidG8yaTR1Mk4wOGJkYjQ?oc=5\" target=\"_blank\">Resmi Gazete'de yayımlandı: Haluk Bayraktar sebebini açıklayarak 30 avroluk sınıra itiraz etti</a>  <font color=\"#6f6f6f\">Yeni Akit Gazetesi</font>",
       "category": "Resmî Gazete",
       "subType": "Genel",
-      "timestamp": "2026-12-31T11:24:07.000Z",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95TXFCMGVldnZhQmFJa2NDRjVLZlJNVGhLem1BVVZmVkxQZ2FSQnM4Q2ZRV2NiRGVTWGxHa2pnTTB0b3BPQ3dfMXRGSThDUUpUZHFtVllIMExqSTZkYnfSAWNBVV95cUxQS2NjYnZFTkxjSFp6SkNmVE9nemswSHdUY21RVUtBbXY5NmZFWXlkRUstTEFRYm5VNlI5WE1WNXB6MzVrYjRMcXlIeW1SXzlJSkFaY2xiMjkzTlRJNnhxRHh4WTA?oc=5",
+      "timestamp": "2027-01-01T13:15:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRVQwTkJSNFpZSm5QcjQxak96Uy1USEhIcURXeFBYaXdUNzVpUVpnMkFEMFc4LVlnMUluQUVCVWJuTENDcldVakpzNWh5QW10cE1rRWViZTF1YkNpaXFYOGQzalBfbERlX1BheXpzWTJrN0xtS2FJQWh6V2lKa005eGxwbFlqSG9VSTE3MXJDTmZlXzBWbkNaLWFtQzA2Qm5odjJoam9NT3VCUURjTWtxdVp5VW1XaDRoelHSAbwBQVVfeXFMT0N1QUxIaWtlQVJXOEpaUThaN3JlU25qOGxiUXVxZEFzM2swZTEtWG9ZTTdsT0hvejlHdHUxZ2ZOVEVBTFhNODNIS3dveVZ4b0lWWTd5NGNtcUdoRnZvakZqeGJheFRLeEJsVmFVX2I3Zkdqb0lfUV9kX2oyaloyWXhRRG0wakN1cjJRaWR5UGRVNUtLN09wQ3pFOS0yOVQ1OEdaWmQyZmJhSjBoUHJidG8yaTR1Mk4wOGJkYjQ?oc=5",
+      "isRelevant": false,
+      "analysis": null
+    },
+    {
+      "source": "Türkiye Cumhuriyeti Resmî Gazete",
+      "title": "Engelli Araç Yeni Düzenleme Resmi Gazete'de Yayımlandı! 2027 ÖTV Muafiyeti Yükseldi: İşte Yeni Şartlar - Van Bölge Gazetesi",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPRk55YzRnUWFoVU1OOE82MnlYdWYyMk1ENzd3VDAxaFBkOVJqQi1FM0hTTjhNUEtYV29xbHdPc3E2UExydUFDSlo2ODBHNHFwV3BDclR3ZENfQ3dwMHB2MjgwWjN3UDlfQk5DeDE4Z2xZNXE3UFJKNHBjX2ZaZW5hMFAzZUN3M2tEd0ltQ3hMVTd4Sm83RXVCMExtWXRiTGNNVm10Vy0wMnJGRjZJSGsydXNpX3UwMkxMRXpkNlh6ajBwS0dEX0NQQU5KWEs?oc=5\" target=\"_blank\">Engelli Araç Yeni Düzenleme Resmi Gazete'de Yayımlandı! 2027 ÖTV Muafiyeti Yükseldi: İşte Yeni Şartlar</a>  <font color=\"#6f6f6f\">Van Bölge Gazetesi</font>",
+      "category": "Resmî Gazete",
+      "subType": "Genel",
+      "timestamp": "2027-01-01T10:57:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRk55YzRnUWFoVU1OOE82MnlYdWYyMk1ENzd3VDAxaFBkOVJqQi1FM0hTTjhNUEtYV29xbHdPc3E2UExydUFDSlo2ODBHNHFwV3BDclR3ZENfQ3dwMHB2MjgwWjN3UDlfQk5DeDE4Z2xZNXE3UFJKNHBjX2ZaZW5hMFAzZUN3M2tEd0ltQ3hMVTd4Sm83RXVCMExtWXRiTGNNVm10Vy0wMnJGRjZJSGsydXNpX3UwMkxMRXpkNlh6ajBwS0dEX0NQQU5KWEs?oc=5",
+      "isRelevant": false,
+      "analysis": null
+    },
+    {
+      "source": "Türkiye Cumhuriyeti Resmî Gazete",
+      "title": "Miras Kalan Araçlar İçin 90 Gün Kuralı Resmi Gazete'de Yayımlandı - Uyan 32",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOTk9XaXd2R2UySGhRUE5FVmpSMGp4RXNXYTdSOFFZS2ZtVVZ2OWdhYnFkWnNjQmZQVmJIcERSb3N4RllXb3AxTDZNcjNKbXVNNG4wMjNpbmlOVWlpUl9tT2owQmI1YzJSVjVuMUZ5SjM5QmxPQ0YzQjlGaTI3eDlGa29HYmg4ZUlmTXI4bFg0UlIxUQ?oc=5\" target=\"_blank\">Miras Kalan Araçlar İçin 90 Gün Kuralı Resmi Gazete'de Yayımlandı</a>  <font color=\"#6f6f6f\">Uyan 32</font>",
+      "category": "Resmî Gazete",
+      "subType": "Genel",
+      "timestamp": "2027-01-01T10:04:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTk9XaXd2R2UySGhRUE5FVmpSMGp4RXNXYTdSOFFZS2ZtVVZ2OWdhYnFkWnNjQmZQVmJIcERSb3N4RllXb3AxTDZNcjNKbXVNNG4wMjNpbmlOVWlpUl9tT2owQmI1YzJSVjVuMUZ5SjM5QmxPQ0YzQjlGaTI3eDlGa29HYmg4ZUlmTXI4bFg0UlIxUQ?oc=5",
+      "isRelevant": false,
+      "analysis": null
+    },
+    {
+      "source": "Türkiye Cumhuriyeti Resmî Gazete",
+      "title": "BDDK, Kapital Faktoring'in Faaliyet İznini İptal Etti! - politikam.com",
+      "body": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXlLUjVLcDRQVkFlYk1aSTlpUEU0UkV4dmxYeGxwUUpYMmljREVfcFF0VU1mSVpkemRQcFlIbGxFQVI0SmRNeHd4UnYxNlROTmp2SWkxNUNqOWtRc2Rub1FPUVZaTHJvVkJQcEgzR2VCTXVJWWZUMGRJX1dwRXFtSzV4czVSM0tD?oc=5\" target=\"_blank\">BDDK, Kapital Faktoring'in Faaliyet İznini İptal Etti!</a>  <font color=\"#6f6f6f\">politikam.com</font>",
+      "category": "Resmî Gazete",
+      "subType": "Genel",
+      "timestamp": "2027-01-01T16:31:00.000Z",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXlLUjVLcDRQVkFlYk1aSTlpUEU0UkV4dmxYeGxwUUpYMmljREVfcFF0VU1mSVpkemRQcFlIbGxFQVI0SmRNeHd4UnYxNlROTmp2SWkxNUNqOWtRc2Rub1FPUVZaTHJvVkJQcEgzR2VCTXVJWWZUMGRJX1dwRXFtSzV4czVSM0tD?oc=5",
       "isRelevant": false,
       "analysis": null
     }
